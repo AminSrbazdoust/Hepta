@@ -1,0 +1,728 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Mukta Mahee";
+    color: #6c757d;
+}
+
+a {
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h5,
+h6 {
+    font-family: "Abril Fatface";
+    color: #111;
+}
+
+input {
+    font-family: "Mukta Mahee";
+}
+
+.over-hidden {
+    overflow: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.container-full {
+    width: 100%;
+    padding: 0 15px;
+}
+
+.full-img {
+    width: 100%;
+    height: auto;
+}
+
+.d-flex {
+    display: flex;
+}
+
+.flex-start {
+    flex-direction: start;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.space-between {
+    justify-content: space-between;
+}
+
+.justify-content-center {
+    justify-content: center;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+.direction-col {
+    flex-direction: column;
+}
+
+.relative {
+    position: relative;
+}
+
+.padding-section {
+    padding: 126px 0;
+}
+
+.padding-section-small {
+    padding: 64px 0;
+}
+
+h2 {
+    font-size: 30px;
+    font-weight: 100;
+}
+
+.transition {
+    transition: all 0.3s;
+}
+
+p {
+    font-size: 18px;
+    font-weight: 200;
+
+}
+
+.p-big {
+    margin-bottom: 30px;
+    font-size: 20px;
+    font-weight: 300;
+}
+
+.bg-gray {
+    background: #fafafa;
+    border-top: 1px solid #e0e0e0;
+}
+
+.bg-green {
+    background: #65c0ba;
+}
+
+.bg-white {
+    background: #fff;
+}
+
+.z-2 {
+    z-index: 2;
+}
+
+.row {
+    display: flex;
+}
+
+.col-1 {
+    width: 8.3%;
+}
+
+.col-2 {
+    width: 16.66%;
+}
+
+.col-3 {
+    width: 25%;
+}
+
+.col-4 {
+    width: 33.33%;
+}
+
+.col-5 {
+    width: 41.66%;
+}
+
+.col-6 {
+    width: 50%;
+}
+
+.col-7 {
+    width: 58.33%;
+}
+
+.col-8 {
+    width: 66.66%;
+}
+
+.col-9 {
+    width: 75%;
+}
+
+.col-10 {
+    width: 83.33%;
+}
+
+.col-11 {
+    width: 91.66%;
+}
+
+.col-12 {
+    width: 100%;
+}
+
+[class^="col-"] {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.mt0 {
+    margin-top: 0;
+}
+
+.mt5 {
+    margin-top: 5px;
+}
+
+.mt10 {
+    margin-top: 10px;
+}
+
+.mt15 {
+    margin-top: 15px;
+}
+
+.mt20 {
+    margin-top: 20px;
+}
+
+.mb0 {
+    margin-bottom: 0;
+}
+
+.mb5 {
+    margin-bottom: 5px;
+}
+
+.mb10 {
+    margin-bottom: 10px;
+}
+
+.mb15 {
+    margin-bottom: 15px;
+}
+
+.mb20 {
+    margin-bottom: 20px;
+}
+
+.mb50 {
+    margin-bottom: 50px;
+}
+
+.pt5 {
+    padding-top: 50px;
+}
+
+.pt10 {
+    padding-top: 10px;
+}
+
+.pt15 {
+    padding-top: 15px;
+}
+
+.pt20 {
+    padding-top: 20px;
+}
+
+.pt30 {
+    padding-top: 30px;
+}
+
+.pt50 {
+    padding-top: 50px;
+}
+
+.pt {
+    padding-top: 100px;
+}
+
+.pb5 {
+    padding-bottom: 5px;
+}
+
+.pb10 {
+    padding-bottom: 10px;
+}
+
+.pb15 {
+    padding-bottom: 15px;
+}
+
+.pb20 {
+    padding-bottom: 20px;
+}
+
+.pb30 {
+    padding-bottom: 30px;
+}
+
+.pb50 {
+    padding-bottom: 50px;
+}
+
+.pb100 {
+    padding-bottom: 100px;
+}
+
+.header-section {
+    text-align: center;
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+
+}
+
+.header-section.color-reverse p {
+    color: #fff;
+
+}
+
+.header-section .title {
+    margin: 0;
+    font-size: 34px;
+    line-height: 1.5;
+}
+
+.header-section.big .title {
+    margin-bottom: 30px;
+    margin-top: 0;
+    font-size: 70px;
+    line-height: 1;
+}
+
+.header-section p {
+    margin: 0;
+}
+
+.gap5 {
+    gap: 5px;
+}
+
+.gap10 {
+    gap: 10px;
+}
+
+.gap15 {
+    gap: 15px;
+}
+
+.gap20 {
+    gap: 20px;
+}
+
+.button {
+    border: 2px solid #f8f9fa;
+    border-radius: 4px;
+    display: inline-block;
+    padding: 10px 30px;
+    text-transform: uppercase;
+    font-size: 15px;
+    color: #f8f9fa;
+    letter-spacing: 3px;
+}
+
+.button:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+.header {
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 2;
+}
+
+.header .header__logo a h3 {
+    font-size: 30px;
+    color: #fff;
+    font-weight: bold;
+}
+
+.header .header__menu {
+    width: 40px;
+    height: 25px;
+}
+
+.header .header__menu span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    border-radius: 9px;
+    background-color: #fff;
+}
+
+.hero {
+    background-image: url(https://themewagon.github.io/hepta/images/hero_1.jpg);
+    background-size: cover;
+    background-position: center center;
+    width: 100%;
+    height: 100vh;
+    min-height: 700px;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    background-position: center center;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    min-height: 700px;
+    background-color: rgba(0, 0, 0, 0.2)
+}
+
+.hero .hero__content {
+    height: 100vh;
+    min-height: 700px;
+    position: relative;
+
+}
+
+.hero .hero__content h1 {
+    font-size: 80px;
+    color: #fff;
+}
+
+.hero .hero__content p {
+    font-size: 30px;
+    font-weight: 200;
+
+}
+
+.hero .hero__content p a {
+    display: inline-block;
+    color: rgba(255, 255, 255, 0.5);
+    border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+.hero .hero__content p a:hover {
+    color: #fff;
+    border-bottom: 2px solid #fff;
+}
+
+.hero .scroll-down {
+    position: absolute;
+    transform: translateX(-50%);
+    left: 50%;
+    bottom: 20px;
+    color: #fff;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 200;
+}
+
+.hero .scroll-down i {
+    rotate: 90deg;
+}
+
+.hero .scroll-down span {
+    display: block;
+    text-transform: uppercase;
+}
+
+
+.section .section__video {
+    color: #65c0ba;
+
+}
+
+.section .section__video .text {
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 18px;
+    letter-spacing: 2px;
+}
+
+.section .section__video:hover {
+    color: #3f9a94;
+}
+
+.section .section__video:hover .icon {
+    border-color: #000;
+}
+
+.section .section__video:hover .icon i {
+    color: #000;
+
+}
+
+.section .section__video .icon {
+    position: relative;
+    width: 50px;
+    height: 50px;
+    border: 2px solid #e6e6e6;
+    border-radius: 50%;
+
+}
+
+.section .section__video .icon i {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.experience img {
+    width: 70px;
+    height: auto;
+}
+
+.experience .list .title {
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.international .international-slider .arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 45px;
+    color: #495057;
+    cursor: pointer;
+}
+
+.international .international-slider .arrow:hover {
+    color: #6c757d;
+}
+
+.international-slider .arrow.left {
+    left: -70px;
+}
+
+.international-slider .arrow.right {
+    right: -70px;
+}
+
+.international .international-slider .dots {
+    position: absolute;
+    left: 50%;
+    bottom: 60px;
+    transform: translateX(-50%);
+
+}
+
+.international .international-slider .dots span {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 2px solid #fff;
+    background-color: #fff;
+}
+
+.international .international-slider .dots span.active {
+    background: transparent;
+}
+
+
+.posts {
+    position: relative;
+}
+
+.posts::before {
+    content: "";
+    position: absolute;
+    top: -340px;
+    left: 0;
+    height: 400px;
+    width: 100%;
+    background-color: #65c0ba;
+    transform: skewY (-4deg);
+    z-index: -1;
+}
+
+
+.posts .posts-list .bottom {
+    background-color: #fff;
+    padding: 30px 25px;
+}
+
+.posts .posts-list .bottom h2 a {
+    color: #000;
+}
+
+.posts .posts-list .bottom h2:hover a {
+    color: #65c0ba;
+}
+
+.testimonial .item img {
+    width: 70px;
+    height: auto;
+    border-radius: 50%;
+}
+
+.testimonial .item .caption {
+    font-size: 20px;
+    color: #000;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+.testimonial .item .author {
+    position: relative;
+}
+
+.testimonial .item .author::before {
+    content: "—";
+    padding: 7px;
+    font-style: italic;
+}
+
+.rating .rating-item img {
+    width: 255px;
+    height: auto;
+}
+
+.rating .rating-item a h3 {
+    font-weight: 500;
+}
+
+.rating .rating-item a:hover h3 {
+    color: #65c0ba;
+}
+
+.rating .rating-item .rating-star span {
+    color: #65c0ba;
+    font-weight: 200;
+    font-size: 12px;
+}
+
+.rating .rating-item .rating-count {
+    font-style: italic;
+    color: #ccc;
+}
+
+.footer {
+    background-color: #1a1a1a;
+    color: #fff;
+}
+
+.footer h3 {
+    color: #fff;
+    font-weight: 500;
+}
+
+.footer .link-list li {
+    margin-bottom: 10px;
+}
+
+.footer .link-list li a {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 18px;
+    font-weight: 200;
+
+}
+
+.footer .link-list li a:hover {
+    color: #fff;
+    cursor: default;
+}
+
+
+.footer .footer-item .contact ul li span {
+    font-style: italic;
+    font-size: 18px;
+    font-weight: 200;
+}
+
+.footer .footer-item .col-3 ul li p {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.footer .footer-item .col-3 ul li a {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 18px;
+    font-weight: 200;
+    margin: 0;
+}
+
+.footer .sign-in .input input {
+    background: transparent;
+    width: 100%;
+    display: block;
+    border: none;
+    outline: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    padding-bottom: 20px;
+    font-size: 16px;
+    padding-right: 45px;
+    transition: all 0.3s;
+}
+
+.footer .sign-in .input input::placeholder {
+    color: rgba(255, 255, 255, 0.2);
+    font-style: italic;
+}
+
+.footer .sign-in .input input:focus {
+    border-bottom: 1px solid rgba(255, 255, 255, 1);
+
+}
+
+.footer .sign-in button {
+    position: absolute;
+    top: 0;
+    right: 15px;
+    bottom: 17px;
+    color: #fff;
+    background: transparent;
+    border: none;
+    outline: 0;
+    font-size: 16px;
+}
+
+.footer .bordertop {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer p {
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 20px;
+    font-weight: 200;
+}
+
+.footer a {
+    color: rgba(255, 255, 255, 0.7)
+}
+
+.footer a:hover {
+    color: #fff;
+}
+
+.footer .social span {
+    padding: 0 5px;
+}
